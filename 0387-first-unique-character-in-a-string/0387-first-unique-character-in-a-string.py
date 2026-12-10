@@ -6,9 +6,10 @@ class Solution:
                 d[i]+=1
             else:
                 d[i]=1
-        for i in range (len(s)):
-            a=s[i]
-            if d[a]==1:
-                return i
+        for j in range(len(s)):
+            i=s[j]
+            if d[i]==1:
+                return j
         return -1
+
         
