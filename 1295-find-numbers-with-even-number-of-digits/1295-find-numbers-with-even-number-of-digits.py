@@ -1,9 +1,9 @@
 class Solution:
-    def findNumbers(self, nums: List[int]) -> int:
+    def findNumbers(self, nums: list[int]) -> int:
         c=0
         for i in nums:
-            a=str(i)
-            if len(a)%2==0:
+            s=str(i)
+            if len(s)%2==0:
                 c+=1
         return c
         
