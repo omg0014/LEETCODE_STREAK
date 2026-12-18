@@ -1,9 +1,10 @@
 class Solution:
-    def removeDuplicates(self, nums: List[int]) -> int:
-        a=list(set(nums))
+    def removeDuplicates(self, nums: list[int]) -> int:
+        new=list(set(nums))
         while nums:
             nums.pop()
-        for i in a:
+        for i in new:
             nums.append(i)
-        nums.sort()
+            nums.sort()
+
         
